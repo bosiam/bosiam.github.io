@@ -1,0 +1,20 @@
+# Hugo build outputs
+/public/
+/resources/
+.hugo_build.lock
+
+# Theme directory (cloned in CI or added via git submodule locally)
+/themes/PaperMod/
+
+# WeChat generated HTML previews
+/dist-wechat/
+
+# Node.js
+/node_modules/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

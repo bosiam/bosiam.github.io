@@ -1,0 +1,17 @@
+{
+  "name": "bosiam-tech-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hugo personal tech blog with one-click WeChat Official Account HTML converter",
+  "scripts": {
+    "new": "node scripts/new-post.mjs",
+    "wechat": "node scripts/to-wechat.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.11.1",
+    "marked": "^15.0.7"
+  }
+}
