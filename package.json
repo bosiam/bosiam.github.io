@@ -7,6 +7,7 @@
   "scripts": {
     "new": "node scripts/new-post.mjs",
     "wechat": "node scripts/to-wechat.mjs",
+    "verify": "node scripts/verify-build.mjs public",
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {

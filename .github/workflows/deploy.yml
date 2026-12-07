@@ -55,6 +55,18 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      - name: Setup Node.js for pre-deploy verification
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Run unit tests and pre-deploy site checks
+        run: |
+          npm ci
+          npm test
+          npm run verify
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

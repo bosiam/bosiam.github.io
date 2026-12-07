@@ -44,10 +44,6 @@ enableEmoji = true
   TocOpen = false
   DateFormat = "2006-01-02"
 
-  [params.homeInfoParams]
-    Title = "你好，欢迎来到 AI智慧鲸的成长笔记"
-    Content = "专注技术沉淀与工程实践，所有文章均以标准 Markdown 编写，同步发布至 GitHub Pages 与微信公众号。"
-
   [params.fuseOpts]
     isCaseSensitive = false
     shouldSort = true
