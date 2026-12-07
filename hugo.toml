@@ -29,7 +29,7 @@ enableEmoji = true
 
 [params]
   env = "production"
-  description = "个人技术博客：记录工程实践、架构思考与工具总结"
+  description = "10年以上后端开发经验，近6年深耕 AI 平台建设与数据处理（AB Agent / Data Agent）。联系邮箱：bosiam@163.com"
   author = "AI智慧鲸"
   defaultTheme = "auto"
   ShowReadingTime = true

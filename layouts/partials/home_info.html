@@ -1,0 +1,21 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info" style="min-height: auto; margin: 16px 0 32px;">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    {{- if $.Content }}
+    <div class="post-content" style="margin-top: 16px;">
+        {{ $.Content }}
+    </div>
+    {{- else }}
+    <div class="entry-content">
+        {{ .Content | markdownify }}
+    </div>
+    {{- end }}
+    {{- if site.Params.socialIcons }}
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+    {{- end }}
+</article>
+{{- end -}}
