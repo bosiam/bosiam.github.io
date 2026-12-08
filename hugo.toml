@@ -30,6 +30,24 @@ enableEmoji = true
 [params]
   env = "production"
   description = "10年以上后端开发经验，近6年深耕 AI 平台建设与数据处理（AB Agent / Data Agent）。联系邮箱：bosiam@163.com"
+  keywords = [
+    "AI智慧鲸",
+    "AI平台架构师",
+    "后端开发",
+    "AB实验平台",
+    "Open AB Agent",
+    "Open Data Agent",
+    "Agent智能体平台",
+    "LangGraph",
+    "MLOps",
+    "特征平台",
+    "大数据架构",
+    "Go",
+    "Java",
+    "Python",
+    "Flink",
+    "Spark"
+  ]
   author = "AI智慧鲸"
   defaultTheme = "auto"
   ShowReadingTime = true

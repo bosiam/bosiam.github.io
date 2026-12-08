@@ -57,6 +57,21 @@ export function validateBuiltSite(publicDir) {
     errors.push("构建产物中仍残留已删除的示例文章 (hello-blog)");
   }
 
+  // 4. 校验 SEO 关键产物（Google 验证文件、robots.txt、sitemap.xml、Person JSON-LD）
+  const requiredFiles = [
+    "googledcd7f39239cc4e3e.html",
+    "robots.txt",
+    "sitemap.xml",
+  ];
+  for (const relFile of requiredFiles) {
+    if (!fs.existsSync(path.join(publicDir, relFile))) {
+      errors.push(`缺少 SEO 关键文件: "${relFile}"`);
+    }
+  }
+  if (!html.includes('"@type": "Person"') && !html.includes('"@type":"Person"')) {
+    errors.push('首页缺少 Person 结构化数据 (JSON-LD)');
+  }
+
   return errors;
 }
 
