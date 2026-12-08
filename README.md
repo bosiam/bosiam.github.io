@@ -1,4 +1,4 @@
-# AI智慧鲸的成长笔记（Hugo + GitHub Pages + 微信公众号双发框架）
+# AI数据鲸的成长笔记（Hugo + GitHub Pages + 微信公众号双发框架）
 
 > 一份标准 Markdown 源码，同时发布至 **https://bosiam.github.io/** 与 **微信公众号**。
 

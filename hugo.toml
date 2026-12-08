@@ -2,7 +2,7 @@ baseURL = "https://bosiam.github.io/"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh"
 hasCJKLanguage = true
-title = "AI智慧鲸的成长笔记"
+title = "AI数据鲸的成长笔记"
 theme = "PaperMod"
 enableRobotsTXT = true
 enableEmoji = true
@@ -31,7 +31,7 @@ enableEmoji = true
   env = "production"
   description = "10年以上后端开发经验，近6年深耕 AI 平台建设与数据处理（AB Agent / Data Agent）。联系邮箱：bosiam@163.com"
   keywords = [
-    "AI智慧鲸",
+    "AI数据鲸",
     "AI平台架构师",
     "后端开发",
     "AB实验平台",
@@ -48,7 +48,7 @@ enableEmoji = true
     "Flink",
     "Spark"
   ]
-  author = "AI智慧鲸"
+  author = "AI数据鲸"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowShareButtons = false

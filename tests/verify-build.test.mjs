@@ -24,7 +24,7 @@ const VALID_INDEX_HTML = `<!doctype html>
 <html>
 <head>
   <meta name="description" content="bosiam@163.com 10年以上后端开发经验">
-  <script type="application/ld+json">{"@type": "Person", "name": "AI智慧鲸"}</script>
+  <script type="application/ld+json">{"@type": "Person", "name": "AI数据鲸"}</script>
 </head>
 <body>
   <main>
