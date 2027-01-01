@@ -1,0 +1,19 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#EFF6FF', 'primaryTextColor': '#0F172A', 'primaryBorderColor': '#2563EB', 'lineColor': '#475569', 'secondaryColor': '#F8FAFC', 'tertiaryColor': '#ECFEFF', 'fontFamily': 'PingFang SC, Microsoft YaHei, sans-serif'}}}%%
+flowchart TD
+    subgraph W1["阶段一：工作日（高基线 10%，配比 50:50）"]
+        A1["对照组 A：10,000 人<br/>转化率 10.0%"]
+        B1["实验组 B：10,000 人<br/>转化率 11.0%（B 胜）"]
+    end
+
+    subgraph W2["阶段二：周末放量（低基线 4%，配比改 20:80）"]
+        A2["对照组 A：10,000 人<br/>转化率 4.0%"]
+        B2["实验组 B：40,000 人<br/>转化率 4.5%（B 胜）"]
+    end
+
+    A1 --> PA["直接合并 A<br/>50% 高基线 + 50% 低基线<br/>汇总转化率 = 7.00%"]
+    A2 --> PA
+    B1 --> PB["直接合并 B<br/>20% 高基线 + 80% 低基线<br/>汇总转化率 = 5.80%"]
+    B2 --> PB
+
+    PA --> R["合并结论反转：A 胜 B 负（-1.20pp）<br/>时间混杂 + 权重漂移制造辛普森悖论"]
+    PB --> R

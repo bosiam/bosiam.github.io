@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://bosiam.github.io/sitemap.xml

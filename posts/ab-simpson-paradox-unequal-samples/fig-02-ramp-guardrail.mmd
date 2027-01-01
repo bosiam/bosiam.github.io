@@ -1,0 +1,13 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#EFF6FF', 'primaryTextColor': '#0F172A', 'primaryBorderColor': '#2563EB', 'lineColor': '#475569', 'secondaryColor': '#F8FAFC', 'tertiaryColor': '#ECFEFF', 'fontFamily': 'PingFang SC, Microsoft YaHei, sans-serif'}}}%%
+flowchart TD
+    Start["业务方提出实验放量诉求"] --> Q{"目标是什么？"}
+
+    Q -->|"小流量验证稳定<br/>想扩大样本池"| Path1["等比例扩大层流量<br/>如总流量 10% → 20% → 50%<br/>组内保持 1:1 不变"]
+    Path1 --> R1["随机化未被破坏<br/>按新周期观察或平滑累加"]
+
+    Q -->|"坚持改组内配比<br/>如 50:50 → 20:80"| Path2["触发平台防呆护栏<br/>实验快照留痕操作记录"]
+    Path2 --> R2["自动切新版本 / 按调流时间点<br/>切分独立统计窗口 + 报表强提示"]
+    R2 --> R2b["严禁跨配比窗口直接合并汇总<br/>同步运行分段 SRM 校验"]
+
+    Q -->|"实验已达标<br/>决定全量上线"| Path3["结束实验统计态<br/>切 100% 推全"]
+    Path3 --> R3["移交常规发布/灰度流程<br/>安排下线实验分流代码"]
